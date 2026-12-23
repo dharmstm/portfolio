@@ -27,6 +27,7 @@ I actively enhance my skills through real-world security testing, vulnerability 
 ### CVE Credits
 
 **CVE-2026-30502**
+**CVE-2026-30503**
 
 ### 🏅 Hall of Fame Recognitions
 
@@ -47,6 +48,9 @@ I enjoy solving complex security challenges, learning emerging technologies, and
 # 🏆 Published CVEs
 
 ### CVE-2026-30503
+
+**Stored Cross-Site Scripting (XSS)**
+OpenKM v6.3.12
 
 ### CVE-2026-30502
 
