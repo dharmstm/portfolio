@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cybersecurity Research | CVE Disclosures | Dharmendra Kumar</title>
+<meta name="description" content="Browse verified cybersecurity research, CVE disclosures, vulnerability analysis, and responsible disclosure work by Dharmendra Kumar.">
+<meta name="robots" content="index, follow"><link rel="canonical" href="https://dharmstm.github.io/portfolio/research/">
+<link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/research.css">
+</head>
+<body>
+<canvas id="cyberGrid" class="cyber-grid"></canvas>
+<nav class="navbar scrolled" id="navbar"><div class="container nav-container"><a href="../index.html" class="nav-logo"><span class="logo-text">DK<span class="logo-dot">.</span></span></a><ul class="nav-links"><li><a class="nav-link" href="../index.html">Home</a></li><li><a class="nav-link" href="../index.html#about">About</a></li><li><a class="nav-link" href="../index.html#projects">Projects</a></li><li><a class="nav-link active" href="./">Research</a></li></ul></div></nav>
+<main class="research-page">
+<header class="research-hero"><div class="container research-hero-grid"><div><div class="research-kicker">Verified vulnerability research</div><h1>Cybersecurity Research</h1><p>Vulnerability disclosures, CVE analysis, root-cause assessments, and responsible disclosure work.</p></div><div class="research-stats"><div class="research-stat"><strong>14</strong><span>Verified CVEs</span></div><div class="research-stat"><strong>14</strong><span>Research pages</span></div></div></div></header>
+<section class="container" aria-label="Research collection">
+<div class="research-controls">
+<div><label for="researchSearch">Search CVEs or keywords</label><input id="researchSearch" type="search" placeholder="Search CVE ID or keyword"></div>
+<div><label for="applicationFilter">Application</label><select id="applicationFilter"><option value="">All applications</option><option>Apache OFBiz</option><option>PHPGurukul Beauty Parlour Management System</option><option>PHPGurukul Employee Leaves Management System</option><option>PHPGurukul News Portal Project</option><option>OpenKM</option></select></div>
+<div><label for="typeFilter">Vulnerability type</label><select id="typeFilter"><option value="">All types</option><option>Expression Language Injection</option><option>Cross-Site Scripting</option><option>Broken Access Control</option><option>Authentication Vulnerabilities</option><option>Session Management</option><option>Information Disclosure</option><option>Cross-Site Request Forgery</option><option>File Upload Vulnerabilities</option><option>Other Vulnerabilities</option></select></div>
+<div><label for="severityFilter">Severity</label><select id="severityFilter"><option value="">All severities</option><option value="critical">Critical</option><option value="high">High</option><option value="medium">Medium</option><option value="low">Low</option></select></div>
+<div><label for="dateSort">Sort</label><select id="dateSort"><option value="newest">Newest</option><option value="oldest">Oldest</option></select></div>
+<button id="clearFilters" type="button">Clear Filters</button>
+</div>
+<div class="research-results-bar"><span id="researchCount">14 research items</span><a href="../index.html">Back to Portfolio</a></div>
+<div class="research-grid" id="researchGrid">
+                <article class="research-card glass-card" data-application="Apache OFBiz" data-type="Expression Language Injection" data-severity="high" data-date="2026-12-03">
+                    <a class="research-card-image" href="cve-2026-129841.html"><img src="../Images/research/cve-2026-129841.svg" alt="CVE-2026-129841 cover: Apache OFBiz menu rendering and expression-language injection boundary" width="1280" height="720" loading="lazy" decoding="async"></a>
+                    <div class="research-card-head"><span class="cve-id">CVE-2026-129841</span><span class="severity severity-high">HIGH · 8.8</span></div>
+                    <h2><a href="cve-2026-129841.html">Expression Language Injection in Apache OFBiz Portal Menus</a></h2>
+                    <p class="research-card-summary">An authenticated user with access to an application listing portal pages in its menu may trigger server-side code execution through a crafted portal page name.</p>
+                    <div class="research-meta"><span><strong>Application:</strong> Apache OFBiz 24.09.03–24.09.08</span><span><strong>Category:</strong> Expression Language Injection · CWE-917</span><span><strong>CVSS:</strong> 8.8 High · Published Dec 3, 2026</span></div>
+                    <div class="research-actions"><a href="cve-2026-129841.html">Read Technical Writeup</a><a href="https://www.cve.org/CVERecord?id=CVE-2026-129841" target="_blank" rel="noopener noreferrer">Official CVE Record</a></div>
+                </article>
+                <article class="research-card glass-card" data-application="PHPGurukul Beauty Parlour Management System" data-type="Other Vulnerabilities" data-severity="low" data-date="2026-11-18">
+                    <div class="research-card-head"><span class="cve-id">CVE-2026-128658</span><span class="severity severity-low">LOW</span></div>
+                    <h2><a href="cve-2026-128658.html">Predictable Appointment and Invoice IDs</a></h2>
+                    <p class="research-card-summary">A non-cryptographic, restricted-range identifier generator makes appointment and invoice record lookups predictable.</p>
+                    <div class="research-meta"><span><strong>Application:</strong> PHPGurukul Beauty Parlour Management System V1.1</span><span><strong>Category:</strong> Other Vulnerabilities</span><span><strong>CVSS:</strong> 3.5 Â· Published Nov 18, 2026</span></div>
+                    <div class="research-actions"><a href="cve-2026-128658.html">Read Technical Writeup</a><a href="https://www.cve.org/CVERecord?id=CVE-2026-128658" target="_blank" rel="noopener noreferrer">Official CVE Record</a></div>
+                </article>
+                <article class="research-card glass-card" data-application="PHPGurukul Beauty Parlour Management System" data-type="Cross-Site Scripting" data-severity="medium" data-date="2026-11-18">
+                    <div class="research-card-head"><span class="cve-id">CVE-2026-128660</span><span class="severity severity-medium">MEDIUM</span></div>
+                    <h2><a href="cve-2026-128660.html">Reflected Cross-Site Scripting</a></h2>
+                    <p class="research-card-summary">The administrator invoice search reflects the searchdata value into HTML without adequate output encoding.</p>
+                    <div class="research-meta"><span><strong>Application:</strong> PHPGurukul Beauty Parlour Management System V1.1</span><span><strong>Category:</strong> Cross-Site Scripting</span><span><strong>CVSS:</strong> 4.8 Â· Published Nov 18, 2026</span></div>
+                    <div class="research-actions"><a href="cve-2026-128660.html">Read Technical Writeup</a><a href="https://www.cve.org/CVERecord?id=CVE-2026-128660" target="_blank" rel="noopener noreferrer">Official CVE Record</a></div>
+                </article>
+                <article class="research-card glass-card" data-application="PHPGurukul Employee Leaves Management System" data-type="Authentication Vulnerabilities" data-severity="critical" data-date="2026-11-18">
+                    <a class="research-card-image" href="cve-2026-128661.html"><img src="../Images/research/cve-2026-128661.svg" alt="CVE-2026-128661 cover: password reset interface and broken verification lock" width="1280" height="720" loading="lazy" decoding="async"></a>
+                    <div class="research-card-head"><span class="cve-id">CVE-2026-128661</span><span class="severity severity-critical">CRITICAL</span></div>
+                    <h2><a href="cve-2026-128661.html">Token-less Password Reset</a></h2>
+                    <p class="research-card-summary">The password recovery workflow accepts a known employee identifier and email without a token or out-of-band verification.</p>
+                    <div class="research-meta"><span><strong>Application:</strong> PHPGurukul Employee Leaves Management System V2.1</span><span><strong>Category:</strong> Authentication Vulnerabilities</span><span><strong>CVSS:</strong> 9.8 Â· Published Nov 18, 2026</span></div>
+                    <div class="research-actions"><a href="cve-2026-128661.html">Read Technical Writeup</a><a href="https://www.cve.org/CVERecord?id=CVE-2026-128661" target="_blank" rel="noopener noreferrer">Official CVE Record</a></div>
+                </article>
+                <article class="research-card glass-card" data-application="PHPGurukul Employee Leaves Management System" data-type="Information Disclosure" data-severity="high" data-date="2026-11-18">
+                    <div class="research-card-head"><span class="cve-id">CVE-2026-128662</span><span class="severity severity-high">HIGH</span></div>
+                    <h2><a href="cve-2026-128662.html">Publicly Downloadable Database Backup</a></h2>
+                    <p class="research-card-summary">An SQL backup stored under the public web root can be downloaded without authentication.</p>
+                    <div class="research-meta"><span><strong>Application:</strong> PHPGurukul Employee Leaves Management System V2.1</span><span><strong>Category:</strong> Information Disclosure</span><span><strong>CVSS:</strong> 7.5 Â· Published Nov 18, 2026</span></div>
+                    <div class="research-actions"><a href="cve-2026-128662.html">Read Technical Writeup</a><a href="https://www.cve.org/CVERecord?id=CVE-2026-128662" target="_blank" rel="noopener noreferrer">Official CVE Record</a></div>
+                </article>
+                <article class="research-card glass-card" data-application="PHPGurukul News Portal Project" data-type="Broken Access Control" data-severity="high" data-date="2026-11-18">
+                    <div class="research-card-head"><span class="cve-id">CVE-2026-128664</span><span class="severity severity-high">HIGH</span></div>
+                    <h2><a href="cve-2026-128664.html">Broken Function Level Authorization</a></h2>
+                    <p class="research-card-summary">The administrator password recovery module changes account passwords without adequate ownership verification or function-level authorization.</p>
+                    <div class="research-meta"><span><strong>Application:</strong> PHPGurukul News Portal Project V4.1</span><span><strong>Category:</strong> Broken Access Control</span><span><strong>CVSS:</strong> 8.3 Â· Published Nov 18, 2026</span></div>
+                    <div class="research-actions"><a href="cve-2026-128664.html">Read Technical Writeup</a><a href="https://www.cve.org/CVERecord?id=CVE-2026-128664" target="_blank" rel="noopener noreferrer">Official CVE Record</a></div>
+                </article>
+                <article class="research-card glass-card" data-application="PHPGurukul News Portal Project" data-type="Cross-Site Scripting" data-severity="medium" data-date="2026-11-18">
+                    <div class="research-card-head"><span class="cve-id">CVE-2026-128665</span><span class="severity severity-medium">MEDIUM</span></div>
+                    <h2><a href="cve-2026-128665.html">Stored Cross-Site Scripting</a></h2>
+                    <p class="research-card-summary">The public news article renderer permits stored HTML or JavaScript supplied by privileged users to execute in readers&#x27; browsers.</p>
+                    <div class="research-meta"><span><strong>Application:</strong> PHPGurukul News Portal Project V4.1</span><span><strong>Category:</strong> Cross-Site Scripting</span><span><strong>CVSS:</strong> 6.1 Â· Published Nov 18, 2026</span></div>
+                    <div class="research-actions"><a href="cve-2026-128665.html">Read Technical Writeup</a><a href="https://www.cve.org/CVERecord?id=CVE-2026-128665" target="_blank" rel="noopener noreferrer">Official CVE Record</a></div>
+                </article>
+                <article class="research-card glass-card" data-application="PHPGurukul News Portal Project" data-type="Cross-Site Scripting" data-severity="medium" data-date="2026-11-18">
+                    <div class="research-card-head"><span class="cve-id">CVE-2026-128666</span><span class="severity severity-medium">MEDIUM</span></div>
+                    <h2><a href="cve-2026-128666.html">Reflected XSS via Request URI</a></h2>
+                    <p class="research-card-summary">REQUEST_URI and HTTP_HOST values are incorporated into social share href attributes without URL encoding.</p>
+                    <div class="research-meta"><span><strong>Application:</strong> PHPGurukul News Portal Project V4.1</span><span><strong>Category:</strong> Cross-Site Scripting</span><span><strong>CVSS:</strong> 6.1 Â· Published Nov 18, 2026</span></div>
+                    <div class="research-actions"><a href="cve-2026-128666.html">Read Technical Writeup</a><a href="https://www.cve.org/CVERecord?id=CVE-2026-128666" target="_blank" rel="noopener noreferrer">Official CVE Record</a></div>
+                </article>
+                <article class="research-card glass-card" data-application="PHPGurukul News Portal Project" data-type="Cross-Site Request Forgery" data-severity="high" data-date="2026-11-18">
+                    <div class="research-card-head"><span class="cve-id">CVE-2026-128667</span><span class="severity severity-high">HIGH</span></div>
+                    <h2><a href="cve-2026-128667.html">Cross-Site Request Forgery</a></h2>
+                    <p class="research-card-summary">Administrative state changes lack anti-CSRF protection and may be reachable with GET requests.</p>
+                    <div class="research-meta"><span><strong>Application:</strong> PHPGurukul News Portal Project V4.1</span><span><strong>Category:</strong> Cross-Site Request Forgery</span><span><strong>CVSS:</strong> 7.1 Â· Published Nov 18, 2026</span></div>
+                    <div class="research-actions"><a href="cve-2026-128667.html">Read Technical Writeup</a><a href="https://www.cve.org/CVERecord?id=CVE-2026-128667" target="_blank" rel="noopener noreferrer">Official CVE Record</a></div>
+                </article>
+                <article class="research-card glass-card" data-application="PHPGurukul News Portal Project" data-type="File Upload Vulnerabilities" data-severity="high" data-date="2026-11-18">
+                    <a class="research-card-image" href="cve-2026-128668.html"><img src="../Images/research/cve-2026-128668.svg" alt="CVE-2026-128668 cover: file upload workflow with weak validation warning" width="1280" height="720" loading="lazy" decoding="async"></a>
+                    <div class="research-card-head"><span class="cve-id">CVE-2026-128668</span><span class="severity severity-high">HIGH</span></div>
+                    <h2><a href="cve-2026-128668.html">Unrestricted File Upload</a></h2>
+                    <p class="research-card-summary">The admin upload workflow accepts arbitrary content because extension and MIME validation is insufficient.</p>
+                    <div class="research-meta"><span><strong>Application:</strong> PHPGurukul News Portal Project V4.1</span><span><strong>Category:</strong> File Upload Vulnerabilities</span><span><strong>CVSS:</strong> 8.8 Â· Published Nov 18, 2026</span></div>
+                    <div class="research-actions"><a href="cve-2026-128668.html">Read Technical Writeup</a><a href="https://www.cve.org/CVERecord?id=CVE-2026-128668" target="_blank" rel="noopener noreferrer">Official CVE Record</a></div>
+                </article>
+                <article class="research-card glass-card" data-application="PHPGurukul News Portal Project" data-type="Session Management" data-severity="high" data-date="2026-11-18">
+                    <div class="research-card-head"><span class="cve-id">CVE-2026-128669</span><span class="severity severity-high">HIGH</span></div>
+                    <h2><a href="cve-2026-128669.html">Session Fixation</a></h2>
+                    <p class="research-card-summary">The PHP session identifier remains unchanged after successful administrator authentication.</p>
+                    <div class="research-meta"><span><strong>Application:</strong> PHPGurukul News Portal Project V4.1</span><span><strong>Category:</strong> Session Management</span><span><strong>CVSS:</strong> 7.1 Â· Published Nov 18, 2026</span></div>
+                    <div class="research-actions"><a href="cve-2026-128669.html">Read Technical Writeup</a><a href="https://www.cve.org/CVERecord?id=CVE-2026-128669" target="_blank" rel="noopener noreferrer">Official CVE Record</a></div>
+                </article>
+                <article class="research-card glass-card" data-application="PHPGurukul Employee Leaves Management System" data-type="Session Management" data-severity="medium" data-date="2026-11-18">
+                    <div class="research-card-head"><span class="cve-id">CVE-2026-128717</span><span class="severity severity-medium">MEDIUM</span></div>
+                    <h2><a href="cve-2026-128717.html">Session Management Weaknesses</a></h2>
+                    <p class="research-card-summary">The PHP session mechanism has fixation risk and sensitive cookie attributes may be missing or improperly configured.</p>
+                    <div class="research-meta"><span><strong>Application:</strong> PHPGurukul Employee Leaves Management System V2.1</span><span><strong>Category:</strong> Session Management</span><span><strong>CVSS:</strong> 5.4 Â· Published Nov 18, 2026</span></div>
+                    <div class="research-actions"><a href="cve-2026-128717.html">Read Technical Writeup</a><a href="https://www.cve.org/CVERecord?id=CVE-2026-128717" target="_blank" rel="noopener noreferrer">Official CVE Record</a></div>
+                </article>
+                <article class="research-card glass-card" data-application="PHPGurukul Employee Leaves Management System" data-type="Authentication Vulnerabilities" data-severity="critical" data-date="2026-11-18">
+                    <div class="research-card-head"><span class="cve-id">CVE-2026-128719</span><span class="severity severity-critical">CRITICAL</span></div>
+                    <h2><a href="cve-2026-128719.html">Password Recovery User Enumeration</a></h2>
+                    <p class="research-card-summary">Password recovery and identity helpers expose observable differences for valid and invalid employee identities.</p>
+                    <div class="research-meta"><span><strong>Application:</strong> PHPGurukul Employee Leaves Management System V2.1</span><span><strong>Category:</strong> Authentication Vulnerabilities</span><span><strong>CVSS:</strong> 9.8 Â· Published Nov 18, 2026</span></div>
+                    <div class="research-actions"><a href="cve-2026-128719.html">Read Technical Writeup</a><a href="https://www.cve.org/CVERecord?id=CVE-2026-128719" target="_blank" rel="noopener noreferrer">Official CVE Record</a></div>
+                </article>
+                <article class="research-card glass-card" data-application="OpenKM" data-type="Cross-Site Scripting" data-severity="high" data-date="2026-11-18">
+                    <a class="research-card-image" href="cve-2026-30502.html"><img src="../Images/research/cve-2026-30502.svg" alt="CVE-2026-30502 cover: document management browser and reflected XSS warning" width="1280" height="720" loading="lazy" decoding="async"></a>
+                    <div class="research-card-head"><span class="cve-id">CVE-2026-30502</span><span class="severity severity-high">HIGH</span></div>
+                    <h2><a href="cve-2026-30502.html">Reflected XSS via Content Parameter</a></h2>
+                    <p class="research-card-summary">OpenKM v6.3.12 reflects crafted Content parameter input without sufficient neutralization.</p>
+                    <div class="research-meta"><span><strong>Application:</strong> OpenKM v6.3.12</span><span><strong>Category:</strong> Cross-Site Scripting</span><span><strong>CVSS:</strong> 8.2 Â· Published Nov 18, 2026</span></div>
+                    <div class="research-actions"><a href="cve-2026-30502.html">Read Technical Writeup</a><a href="https://www.cve.org/CVERecord?id=CVE-2026-30502" target="_blank" rel="noopener noreferrer">Official CVE Record</a></div>
+                </article>
+<div class="no-results" id="noResults">No research matches the selected filters.</div>
+</div></section></main>
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+<script src="../js/app.js?v=research-covers-1"></script><script src="./research.js"></script>
+</body></html>
