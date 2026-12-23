@@ -1,6 +1,0 @@
-.env
-/vendor/
-/storage/*
-!/storage/.gitkeep
-*.log
-.phpunit.cache/
