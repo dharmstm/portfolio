@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Penetration Testing Methodology</title>
+  <desc id="desc">A cybersecurity illustration showing seven penetration testing phases around a central shield.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071522"/><stop offset="1" stop-color="#10192c"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00f5d4"/><stop offset="1" stop-color="#39ff14"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="8" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <path d="M0 590h1280M0 130h1280M160 0v720M1120 0v720" stroke="#153147" stroke-width="2" opacity=".45"/>
+  <g fill="none" stroke="#00f5d4" stroke-width="3" opacity=".55"><path d="M170 180L360 270M1110 180L920 270M150 540L350 430M1130 540L930 430"/><circle cx="170" cy="180" r="10"/><circle cx="1110" cy="180" r="10"/><circle cx="150" cy="540" r="10"/><circle cx="1130" cy="540" r="10"/></g>
+  <g font-family="Arial, sans-serif" text-anchor="middle"><text x="640" y="105" fill="#8ea4b9" font-size="20" letter-spacing="6">AUTHORIZED SECURITY ASSESSMENT</text><text x="640" y="175" fill="#f4f7fb" font-size="52" font-weight="700">PENETRATION TESTING</text><text x="640" y="225" fill="#00f5d4" font-size="26" letter-spacing="3">A PRACTICAL 7-STEP METHODOLOGY</text></g>
+  <g font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#dce8f4"><g><circle cx="170" cy="180" r="48" fill="#0d2b3b" stroke="#00f5d4" stroke-width="3"/><text x="170" y="174">01</text><text x="170" y="198" fill="#00f5d4" font-size="13">RECON</text></g><g><circle cx="1110" cy="180" r="48" fill="#0d2b3b" stroke="#00f5d4" stroke-width="3"/><text x="1110" y="174">02</text><text x="1110" y="198" fill="#00f5d4" font-size="13">SCAN</text></g><g><circle cx="150" cy="540" r="48" fill="#0d2b3b" stroke="#00f5d4" stroke-width="3"/><text x="150" y="534">06</text><text x="150" y="558" fill="#00f5d4" font-size="13">REPORT</text></g><g><circle cx="1130" cy="540" r="48" fill="#0d2b3b" stroke="#00f5d4" stroke-width="3"/><text x="1130" y="534">07</text><text x="1130" y="558" fill="#00f5d4" font-size="13">RETEST</text></g></g>
+  <g filter="url(#glow)"><path d="M640 260l150 70v125c0 112-150 185-150 185S490 567 490 455V330l150-70z" fill="#082532" stroke="url(#accent)" stroke-width="6"/><path d="M640 345l-55 27v53c0 39 55 66 55 66s55-27 55-66v-53l-55-27z" fill="#00cdb8" opacity=".9"/><path d="M615 426l20 20 35-43" fill="none" stroke="#071522" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#eaf4ff"><text x="640" y="660" font-size="18" letter-spacing="4">DISCOVER  •  VALIDATE  •  REMEDIATE</text></g>
+</svg>
