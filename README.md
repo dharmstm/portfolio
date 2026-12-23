@@ -1,263 +1,215 @@
-# 🛡️ Penetration Tester | Security Researcher | Offensive Security Enthusiast | VAPT Engineer
+# Dharmendra Kumar | Cybersecurity Portfolio
+
+Professional portfolio for **Dharmendra Kumar (dharmstm)**, an eJPT v2 certified cybersecurity professional focused on penetration testing, vulnerability research, web application security, and responsible disclosure.
+
+[![Live Portfolio](https://img.shields.io/badge/Live-Portfolio-00d9c0?style=for-the-badge)](https://dharmstm.github.io/portfolio/)
+[![GitHub](https://img.shields.io/badge/GitHub-dharmstm-111827?style=for-the-badge&logo=github)](https://github.com/dharmstm)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-dharmstm-b91c1c?style=for-the-badge&logo=tryhackme)](https://tryhackme.com/p/dharmstm)
+
+## Overview
+
+This repository contains a responsive, static cybersecurity portfolio. It presents professional services, security projects, vulnerability research, CVE writeups, technical blog articles, certifications, responsible-disclosure work, and contact information in a single deployable website.
 
-<div align="center">
+The site is intentionally implemented without a server-side runtime or database. It can be hosted directly from GitHub Pages or any static web server.
 
-### 👋 Hello, I'm Dharmendra Kumar (dharmstm)
+## Key Capabilities
 
-### 🏆 eJPT v2 Certified Security Professional
+- Responsive dark cybersecurity-themed interface
+- Homepage sections for profile, services, projects, research, and contact
+- Dedicated service pages for web, network, API, mobile, cloud, IoT, VAPT, source-code review, consultation, and security training
+- Searchable and filterable vulnerability research catalog
+- Individual CVE research pages with technical analysis, impact, remediation, references, and disclosure context
+- Dedicated cybersecurity blog with a consistent article layout
+- Clean directory-based URLs using `index.html` inside each page directory
+- Downloadable resume asset
+- Accessible navigation, semantic HTML, responsive mobile menu, and back-to-top controls
+- SEO metadata, canonical URLs, Open Graph metadata, Twitter metadata, `robots.txt`, and `sitemap.xml`
 
-**Ethical Hacker • Security Researcher • VAPT Specialist • Web Application Security Expert**
+## Repository Structure
 
-[🌐 Portfolio](https://dharmstm.github.io/portfolio) • [💻 GitHub](https://github.com/dharmstm) • [🚩 TryHackMe](https://tryhackme.com/p/dharmstm) • [💼 LinkedIn](https://linkedin.com/in/dharmstm)
+```text
+portfolio/
+├── index.html                    # Main portfolio landing page
+├── blog/
+│   ├── index.html                # Blog listing
+│   └── <article>/index.html      # Individual blog article
+├── research/
+│   ├── index.html                # Research catalog and filters
+│   ├── research.js               # Research search, filtering, and sorting
+│   └── <cve-id>/index.html       # Individual CVE research page
+├── services/
+│   └── <service>/index.html      # Individual security service page
+├── css/                          # Shared, research, blog, and service styles
+├── js/                           # Shared site and blog JavaScript
+├── Images/                       # Logos, illustrations, project media, and research covers
+├── sitemap.xml                   # Search-engine sitemap
+├── robots.txt                    # Crawler directives
+└── _config.yml                   # GitHub Pages configuration
+```
 
----
+## Site Routes
 
-</div>
+The website uses clean, directory-based routes instead of exposing `.html` filenames:
 
----
+| Area | Route |
+| --- | --- |
+| Portfolio | `/portfolio/` |
+| Blog listing | `/portfolio/blog/` |
+| Research catalog | `/portfolio/research/` |
+| Blog article | `/portfolio/blog/<article>/` |
+| CVE writeup | `/portfolio/research/<cve-id>/` |
+| Service page | `/portfolio/services/<service>/` |
 
-# 👨‍💻 About Me
+Each detail route contains an `index.html` entry point so it works on GitHub Pages and standard static web servers.
 
-💬 **Hello Members,**
+## Security Services
 
-Hi, I’m **Dharmendra Kumar (dharmstm)**, an **eJPT v2 Certified Cybersecurity Enthusiast, Junior Penetration Tester, and Ethical Hacker** with a strong focus on **Web Application Security** and **Vulnerability Assessment & Penetration Testing (VAPT)**.
+The portfolio currently presents ten distinct service areas:
 
-I actively enhance my skills through real-world security testing, vulnerability research, bug bounty programs, and Capture The Flag (CTF) challenges. My hands-on experience includes working with **Burp Suite, Nmap, Metasploit, Wireshark, OWASP Top 10**, as well as **Python and C** for automation and security research.
+1. Web Application Penetration Testing
+2. Network Penetration Testing
+3. API Security Testing
+4. Mobile Application Security
+5. Vulnerability Assessment and Penetration Testing (VAPT)
+6. Cloud Security Assessment
+7. IoT Security Testing
+8. Secure Source Code Review
+9. Cybersecurity Consultation
+10. Security Awareness Training
 
-### CVE Credits
+VAPT is positioned as the broad assessment offering. The remaining services focus on specific technologies, attack surfaces, or security outcomes.
 
-**CVE-2026-30502**
-**CVE-2026-30503**
+## Research and Technical Content
 
-### 🏅 Hall of Fame Recognitions
+The research section documents vulnerability analysis and responsible-disclosure work. Individual research pages are structured to provide:
 
-🥇 **NASA** Vulnerability Disclosure Program
+- Executive summary
+- Affected application and version information
+- Vulnerability classification and CWE context
+- CVSS information where verified
+- Root-cause analysis
+- Safe technical validation guidance
+- Security impact
+- Remediation and mitigation recommendations
+- Disclosure timeline
+- External references and related research
 
-🥇 **Ulta Beauty** Security Program
+The Blog section contains practical security content covering penetration-testing methodology, secure development, threat intelligence, and ethical hacking.
 
-🥇 **Dreamscape Networks** Security Program
+## Featured Projects
 
-These recognitions reflect my commitment to responsible vulnerability disclosure and helping organizations strengthen their security posture.
+### SurfaceHunter — Bug Bounty Recon Automation Framework
 
-I am passionate about **ethical hacking, penetration testing, vulnerability research, and bug bounty hunting**. To continuously improve my practical skills, I actively participate in platforms such as Hack The Box and TryHackMe.
+An automation framework for authorized reconnaissance workflows, including subdomain enumeration, directory discovery, endpoint discovery, technology fingerprinting, and structured reporting.
 
-I enjoy solving complex security challenges, learning emerging technologies, and collaborating with the cybersecurity community. Looking forward to connecting with fellow professionals and contributing to a safer digital world. 🔐
+Project: [SurfaceHunter](https://dharmstm.github.io/SurfaceHunter/)
 
----
+### Real-Time IoT Security Monitoring Dashboard
 
-# 🏆 Published CVEs
+A monitoring concept for identifying suspicious activity, unauthorized access attempts, and anomalous traffic behavior in IoT environments using Python-based security tooling.
 
-### CVE-2026-30503
+### Web Application Vulnerability Scanner
 
-**Stored Cross-Site Scripting (XSS)**
-OpenKM v6.3.12
+An automation-focused project for identifying common web security weaknesses such as injection risks, cross-site scripting, insecure configurations, and information-disclosure conditions.
 
-### CVE-2026-30502
+## Technology Stack
 
-**Reflected Cross-Site Scripting (XSS)**
-OpenKM v6.3.12
+### Frontend
 
----
+- HTML5 with semantic page structure
+- CSS3 with responsive layouts, animations, grid, and glassmorphism components
+- Vanilla JavaScript for navigation, counters, filters, sorting, and UI interactions
 
-# 🚀 Featured Security Projects
+### Security and Research Tooling
 
-## Real-Time IoT Security Monitoring Dashboard
+- Burp Suite
+- OWASP ZAP
+- Nmap
+- Metasploit
+- Gobuster
+- Nikto
+- Wireshark
+- OWASP Top 10
+- OWASP API Security Top 10
+- MITRE ATT&CK
 
-A real-time monitoring platform designed to detect suspicious activities, unauthorized access attempts and anomalous network behavior in IoT environments.
+### Programming and Platforms
 
-**Technologies:** Python, Flask, Scapy, WebSocket
+- Python
+- Bash
+- JavaScript
+- Linux and Kali Linux
+- Windows
+- Git and GitHub Pages
 
----
+## Local Development
 
-## Bug Bounty Recon Automation Framework
+This is a static website and does not require a package manager or backend service.
 
-An automated reconnaissance platform for bug bounty and penetration testing engagements.
+### Option 1: Open directly
 
-**Features:**
+Open `index.html` in a browser. Some browser security policies may limit local navigation or asset loading, so a local HTTP server is recommended for complete testing.
 
-* Subdomain Enumeration
-* Directory Bruteforcing
-* Endpoint Discovery
-* Technology Fingerprinting
+### Option 2: Use Apache/XAMPP
 
-**Technologies:** Python, Bash, APIs
+Place the repository inside the Apache document root and open:
 
----
+```text
+http://localhost/portfolio/
+```
 
-## Web Application Vulnerability Scanner
+### Option 3: Use any static HTTP server
 
-Automated vulnerability scanner capable of identifying OWASP Top 10 vulnerabilities.
+Serve the repository root on a local HTTP port and open the displayed local URL. Verify that the homepage, Blog, Research, and Service directory routes return successfully.
 
-**Detection Capabilities:**
+Before deployment, verify:
 
-* SQL Injection
-* Cross-Site Scripting (XSS)
-* Security Misconfigurations
-* Information Disclosure
+- Homepage loads correctly
+- Blog and research directory routes return `200 OK`
+- Service routes load their CSS, JavaScript, and image assets
+- Research filters and sorting work
+- Resume download works
+- Mobile navigation opens and closes correctly
+- No internal links point to removed `.html` routes
 
-**Technologies:** Python, Security Automation
+## Deployment
 
----
+The repository is configured for GitHub Pages deployment from the `main` branch.
 
-# 📚 Research & Knowledge Sharing
+Live website: [dharmstm.github.io/portfolio](https://dharmstm.github.io/portfolio/)
 
-I actively publish cybersecurity content covering:
+To publish updates:
 
-* Ethical Hacking
-* Penetration Testing
-* Secure Coding
-* Threat Intelligence
-* Vulnerability Research
-* Bug Bounty Methodologies
-* Web Application Security
-* Security Best Practices
+```bash
+git add .
+git commit -m "Describe the update"
+git push origin main
+```
 
----
+After pushing, GitHub Pages may take a short time to rebuild and publish the latest commit.
 
-# 🛠️ Tools & Technologies
+## Responsible Use
 
-### Offensive Security
+All security content and tooling references in this repository are intended for authorized testing, defensive validation, education, and responsible vulnerability disclosure only.
 
-Burp Suite • OWASP ZAP • Nmap • Metasploit • Nikto • Gobuster • Hydra
+- Test only assets that are explicitly in scope.
+- Obtain written authorization before performing security testing.
+- Avoid accessing, modifying, or retaining data that is not required for validation.
+- Use isolated test environments where possible.
+- Follow the target organization's rules of engagement and disclosure policy.
 
-### Networking
+## Professional Profile
 
-Wireshark • TCP/IP • DNS • HTTP • HTTPS
+- **Name:** Dharmendra Kumar
+- **Handle:** dharmstm
+- **Focus:** Penetration Testing, VAPT, Web Application Security, API Security, Vulnerability Research
+- **Certification:** eJPT v2
+- **Portfolio:** [dharmstm.github.io/portfolio](https://dharmstm.github.io/portfolio/)
+- **GitHub:** [github.com/dharmstm](https://github.com/dharmstm)
+- **LinkedIn:** [linkedin.com/in/dharmstm](https://linkedin.com/in/dharmstm)
+- **TryHackMe:** [tryhackme.com/p/dharmstm](https://tryhackme.com/p/dharmstm)
+- **X:** [x.com/dharmstm](https://x.com/dharmstm)
 
-### Programming
+## License and Content Notice
 
-Python • Bash • JavaScript
-
-### Operating Systems
-
-Kali Linux • Linux • Windows
-
-### Security Frameworks
-
-OWASP Top 10 • OWASP API Security Top 10 • MITRE ATT&CK
-
----
-
-# 🌐 Connect With Me
-
-### Portfolio
-
-https://dharmstm.github.io/portfolio
-
-### GitHub
-
-https://github.com/dharmstm
-
-### LinkedIn
-
-https://linkedin.com/in/dharmstm
-
-### TryHackMe
-
-https://tryhackme.com/p/dharmstm
-
-### Medium
-
-https://medium.com/@dharmstm
-
-### X (Twitter)
-
-https://x.com/dharmstm
-
-### Instagram
-
-https://instagram.com/dharmstm
-
-### Facebook
-
-https://facebook.com/dharmendracyberhacks
-
----
-
-## ⭐ Support My Work
-
-If you find my research, reports, tools, or projects useful:
-
-⭐ Star this repository
-
-🍴 Fork the repository
-
-🔔 Follow my GitHub profile
-
-📢 Share with the cybersecurity community
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-blue?style=for-the-badge)](https://dharmstm.github.io/portfolio)
-[![GitHub](https://img.shields.io/badge/GitHub-dharmstm-black?style=for-the-badge\&logo=github)](https://github.com/dharmstm)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-dharmstm-blue?style=for-the-badge\&logo=linkedin)](https://linkedin.com/in/dharmstm)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-dharmstm-red?style=for-the-badge\&logo=tryhackme)](https://tryhackme.com/p/dharmstm)
-[![Medium](https://img.shields.io/badge/Medium-dharmstm-black?style=for-the-badge\&logo=medium)](https://medium.com/@dharmstm)
-[![X](https://img.shields.io/badge/X-@dharmstm-black?style=for-the-badge\&logo=x)](https://x.com/dharmstm)
-[![Instagram](https://img.shields.io/badge/Instagram-dharmstm-E4405F?style=for-the-badge\&logo=instagram)](https://instagram.com/dharmstm)
-[![Facebook](https://img.shields.io/badge/Facebook-dharmendracyberhacks-1877F2?style=for-the-badge\&logo=facebook)](https://facebook.com/dharmendracyberhacks)
-
-</div>
-
----
-
-## 📫 Contact Information
-
-* 👨‍💻 **Dharmendra Kumar (dharmstm)**
-* 🛡️ **Cybersecurity Engineer & Penetration Tester**
-* 🎖️ **eJPT v2 Certified**
-* 🏆 **NASA, Ulta Beauty & Dreamscape Hall of Fame**
-* 🌐 **Portfolio:** https://dharmstm.github.io/portfolio
-* 🔗 **LinkedIn:** https://linkedin.com/in/dharmstm
-* 💻 **GitHub:** https://github.com/dharmstm
-* 🚩 **TryHackMe:** https://tryhackme.com/p/dharmstm
-
-<!--
-SEO Keywords
-
-Dharmendra Kumar
-dharmstm
-dharmendrastm
-dharmendra cybersecurity portfolio
-dharmstm portfolio
-Cybersecurity Portfolio
-Ethical Hacker
-Junior Penetration Tester
-eJPT v2 Certified
-eJPT Certified Ethical Hacker
-Cybersecurity Researcher
-Security Researcher
-Vulnerability Assessment and Penetration Testing
-VAPT Engineer
-Web Application Security
-Application Security
-Network Security
-OWASP Top 10
-Bug Bounty Hunter
-Responsible Disclosure
-Responsible Disclosure Recognition
-Security Vulnerability Research
-Security Analyst
-Information Security
-Cybersecurity Engineer
-Web Security Testing
-Bug Hunting
-Red Teaming
-CTF Player
-Cybersecurity Projects
-TryHackMe Writeups
-Hack The Box Writeups
-Cybersecurity Blog
-GitHub Security Researcher
-Cybersecurity Student
-NASA Hall of Fame Recognition
-Ethical Hacking Portfolio
-Penetration Testing Portfolio
-dharmendra ethical hacker
-dharmendra cybersecurity researcher
-dharmstm cybersecurity
--->
+The source code and original website content in this repository are personal portfolio materials. Security research references, vulnerability identifiers, third-party logos, and external project links remain subject to their respective owners, licenses, and disclosure terms.
