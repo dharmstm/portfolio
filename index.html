@@ -94,13 +94,14 @@
     <!-- Navbar -->
     <nav class="navbar" id="navbar">
         <div class="container nav-container">
-            <a href="#" class="nav-logo">
+            <a href="#" class="nav-logo" aria-label="CYBERWITHDHARM home">
                 <svg class="logo-svg" viewBox="0 0 40 44" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <path d="M20 2L4 10v12c0 11 16 18 16 18s16-7 16-18V10L20 2z" stroke="url(#logoGrad)" stroke-width="2" fill="rgba(0,245,212,0.06)"/>
                     <path d="M14 22l4 4 8-8" stroke="#00f5d4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
                     <defs><linearGradient id="logoGrad" x1="4" y1="2" x2="36" y2="42"><stop stop-color="#00f5d4"/><stop offset="1" stop-color="#39ff14"/></linearGradient></defs>
                 </svg>
                 <img class="logo-watermark-small" src="Images/watermark_logo_82.png" alt="Dharmendra Kumar">
+                <span class="logo-text">CYBERWITH<span class="logo-dot">DHARM</span></span>
             </a>
             <ul class="nav-links" id="navLinks">
                 <li><a href="#home" class="nav-link active" data-text="Home">Home</a></li>
@@ -115,6 +116,10 @@
                 <span class="btn-text">Hire Me</span>
                 <span class="btn-shine"></span>
             </a>
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+                <i class="fas fa-moon" aria-hidden="true"></i>
+                <span class="theme-toggle-label">Light</span>
+            </button>
             <button class="hamburger" id="hamburger" aria-label="Toggle menu">
                 <span></span><span></span><span></span>
             </button>
@@ -530,33 +535,33 @@
                 <p class="section-subtitle">Security tools and systems I've engineered to solve real-world cybersecurity challenges</p>
             </div>
             <div class="projects-grid">
-                <div class="project-card glass-card reveal">
+                <a href="https://dharmstm.github.io/Threat-Matrix" class="project-card glass-card reveal" target="_blank" rel="noopener noreferrer" aria-label="Open Threat Matrix CVSS and vulnerability dashboard project">
                     <div class="project-image">
-                        <img src="Images/Real-Time IoT Device Security Monitoring.png" alt="Real-Time IoT Security Monitoring Dashboard">
+                        <img src="Images/Threat Matrix CVSS v4.png" alt="Threat Matrix CVSS v4 calculator and vulnerability dashboard">
                         <div class="project-overlay">
-                            <span class="project-tag"><i class="fas fa-microchip"></i> IoT Security</span>
+                            <span class="project-tag"><i class="fas fa-shield-halved"></i> Threat Intelligence</span>
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3>Real-Time IoT Device Security Monitoring</h3>
-                        <p>Engineered an intelligent monitoring system that performs continuous surveillance of IoT device networks, detecting anomalous traffic patterns and unauthorized access attempts. Features a real-time dashboard with instant alert notifications for security teams.</p>
+                        <h3>Threat Matrix — CVSS &amp; Vulnerability Dashboard</h3>
+                        <p>A browser-based security toolkit for calculating CVSS v3.1 and v4.0 scores, copying vectors, and turning vulnerability severity counts into visual reports. Includes threat and environmental metrics, local storage, and PNG export tools with no API key or build step.</p>
                         <div class="project-tech">
-                            <span>Python</span><span>Scapy</span><span>Flask</span><span>WebSocket</span>
+                            <span>CVSS v3.1</span><span>CVSS v4.0</span><span>JavaScript</span><span>Chart.js</span><span>html2canvas</span>
                         </div>
                     </div>
-                </div>
-                <a href="https://dharmstm.github.io/SurfaceHunter/" class="project-card glass-card reveal" target="_blank" rel="noopener noreferrer" aria-label="Open SurfaceHunter Bug Bounty Recon Automation Framework">
+                </a>
+                <a href="https://dharmstm.github.io/SurfaceHunter/" class="project-card glass-card reveal" target="_blank" rel="noopener noreferrer" aria-label="Open SurfaceHunter OSINT and reconnaissance automation platform">
                     <div class="project-image">
-                        <img src="Images/Bug Bounty Recon Automation Tool.png" alt="Bug Bounty Reconnaissance Automation Framework">
+                        <img src="Images/Bug Bounty Recon Automation Tool.png" alt="SurfaceHunter OSINT and reconnaissance automation platform">
                         <div class="project-overlay">
-                            <span class="project-tag"><i class="fas fa-search"></i> Automation</span>
+                            <span class="project-tag"><i class="fas fa-search"></i> Reconnaissance</span>
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3>Bug Bounty Recon Automation Framework</h3>
-                        <p>Developed a comprehensive reconnaissance automation pipeline that streamlines the information gathering phase of security assessments. Automates subdomain enumeration, directory brute-forcing, endpoint discovery, and technology fingerprinting with structured output reporting.</p>
+                        <h3>SurfaceHunter — OSINT &amp; Reconnaissance Automation</h3>
+                        <p>A browser-based reconnaissance platform that automates Google dorking and OWASP Top-25 parameter discovery for authorized security testing. It includes 250+ curated dorks across 24+ vulnerability categories, 150+ high-risk parameter patterns, severity classification, one-click query generation, and a zero-backend privacy-first workflow.</p>
                         <div class="project-tech">
-                            <span>Python</span><span>Bash</span><span>APIs</span><span>Recon</span>
+                            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Google Dorks</span><span>OWASP Top-25</span>
                         </div>
                     </div>
                 </a>
@@ -599,9 +604,9 @@
                     </div>
                     <div class="blog-content">
                         <div class="blog-category-tag">Expression Language Injection</div>
-                        <h3><a href="research/cve-2026-129841/">CVE-2026-129841: Expression Language Injection in Apache OFBiz</a></h3>
+                        <h3><a href="research/cve-2026-129841/index.html">CVE-2026-129841: Expression Language Injection in Apache OFBiz</a></h3>
                         <p>An authenticated expression-language injection in portal page menu rendering can lead to server-side code execution. Fixed in Apache OFBiz 24.09.09.</p>
-                        <a href="research/cve-2026-129841/" class="blog-read-more"><span>Read Technical Writeup</span><i class="fas fa-arrow-right"></i></a>
+                        <a href="research/cve-2026-129841/index.html" class="blog-read-more"><span>Read Technical Writeup</span><i class="fas fa-arrow-right"></i></a>
                     </div>
                 </div>
                 <div class="blog-card glass-card reveal">
@@ -611,9 +616,9 @@
                     </div>
                     <div class="blog-content">
                         <div class="blog-category-tag">Authentication Vulnerability</div>
-                        <h3><a href="research/cve-2026-128661/">CVE-2026-128661: Token-less Password Reset in ELMS v2.1</a></h3>
+                        <h3><a href="research/cve-2026-128661/index.html">CVE-2026-128661: Token-less Password Reset in ELMS v2.1</a></h3>
                         <p>Critical account-takeover risk when password recovery accepts a valid employee identifier and email without an out-of-band verification mechanism.</p>
-                        <a href="research/cve-2026-128661/" class="blog-read-more"><span>Read Technical Writeup</span><i class="fas fa-arrow-right"></i></a>
+                        <a href="research/cve-2026-128661/index.html" class="blog-read-more"><span>Read Technical Writeup</span><i class="fas fa-arrow-right"></i></a>
                     </div>
                 </div>
                 <div class="blog-card glass-card reveal">
@@ -623,9 +628,9 @@
                     </div>
                     <div class="blog-content">
                         <div class="blog-category-tag">Cross-Site Scripting</div>
-                        <h3><a href="research/cve-2026-30502/">CVE-2026-30502: Reflected XSS in OpenKM v6.3.12</a></h3>
+                        <h3><a href="research/cve-2026-30502/index.html">CVE-2026-30502: Reflected XSS in OpenKM v6.3.12</a></h3>
                         <p>A crafted Content parameter value can inject executable JavaScript into the browser context of a user interacting with the affected application.</p>
-                        <a href="research/cve-2026-30502/" class="blog-read-more"><span>Read Technical Writeup</span><i class="fas fa-arrow-right"></i></a>
+                        <a href="research/cve-2026-30502/index.html" class="blog-read-more"><span>Read Technical Writeup</span><i class="fas fa-arrow-right"></i></a>
                     </div>
                 </div>
                 <div class="blog-card glass-card reveal">
@@ -635,22 +640,22 @@
                     </div>
                     <div class="blog-content">
                         <div class="blog-category-tag">File Upload Vulnerability</div>
-                        <h3><a href="research/cve-2026-128668/">CVE-2026-128668: Unrestricted File Upload in News Portal v4.1</a></h3>
+                        <h3><a href="research/cve-2026-128668/index.html">CVE-2026-128668: Unrestricted File Upload in News Portal v4.1</a></h3>
                         <p>Weak upload validation permits dangerous content to reach application storage and may create a server-dependent remote code execution path.</p>
-                        <a href="research/cve-2026-128668/" class="blog-read-more"><span>Read Technical Writeup</span><i class="fas fa-arrow-right"></i></a>
+                        <a href="research/cve-2026-128668/index.html" class="blog-read-more"><span>Read Technical Writeup</span><i class="fas fa-arrow-right"></i></a>
                     </div>
                 </div>
                 <div class="blog-card glass-card reveal">
                     <div class="blog-image"><img src="Images/research/cve-2026-128658.svg" alt="CVE-2026-128658: predictable appointment and invoice IDs" width="1280" height="720" loading="lazy" decoding="async"><div class="blog-date-badge"><i class="far fa-calendar-alt"></i> Nov 18, 2026</div></div>
-                    <div class="blog-content"><div class="blog-category-tag">Information Disclosure</div><h3><a href="research/cve-2026-128658/">CVE-2026-128658: Predictable Appointment and Invoice IDs</a></h3><p>A restricted-range identifier generator makes appointment and invoice record lookups predictable.</p><a href="research/cve-2026-128658/" class="blog-read-more"><span>Read Technical Writeup</span><i class="fas fa-arrow-right"></i></a></div>
+                    <div class="blog-content"><div class="blog-category-tag">Information Disclosure</div><h3><a href="research/cve-2026-128658/index.html">CVE-2026-128658: Predictable Appointment and Invoice IDs</a></h3><p>A restricted-range identifier generator makes appointment and invoice record lookups predictable.</p><a href="research/cve-2026-128658/index.html" class="blog-read-more"><span>Read Technical Writeup</span><i class="fas fa-arrow-right"></i></a></div>
                 </div>
                 <div class="blog-card glass-card reveal">
                     <div class="blog-image"><img src="Images/research/cve-2026-128660.svg" alt="CVE-2026-128660: reflected cross-site scripting" width="1280" height="720" loading="lazy" decoding="async"><div class="blog-date-badge"><i class="far fa-calendar-alt"></i> Nov 18, 2026</div></div>
-                    <div class="blog-content"><div class="blog-category-tag">Cross-Site Scripting</div><h3><a href="research/cve-2026-128660/">CVE-2026-128660: Reflected Cross-Site Scripting</a></h3><p>The administrator invoice search reflects the searchdata value into HTML without adequate output encoding.</p><a href="research/cve-2026-128660/" class="blog-read-more"><span>Read Technical Writeup</span><i class="fas fa-arrow-right"></i></a></div>
+                    <div class="blog-content"><div class="blog-category-tag">Cross-Site Scripting</div><h3><a href="research/cve-2026-128660/index.html">CVE-2026-128660: Reflected Cross-Site Scripting</a></h3><p>The administrator invoice search reflects the searchdata value into HTML without adequate output encoding.</p><a href="research/cve-2026-128660/index.html" class="blog-read-more"><span>Read Technical Writeup</span><i class="fas fa-arrow-right"></i></a></div>
                 </div>
             </div>
             <div class="center" style="margin-top:34px;">
-                <a href="research/" class="btn btn-cyber"><span class="btn-text"><i class="fas fa-folder-open"></i> View All Research</span><span class="btn-border"></span></a>
+                <a href="research/index.html" class="btn btn-cyber"><span class="btn-text"><i class="fas fa-folder-open"></i> View All Research</span><span class="btn-border"></span></a>
             </div>
         </div>
     </section>
@@ -742,9 +747,10 @@
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-brand">
-                    <a href="#" class="nav-logo">
+                    <a href="#" class="nav-logo" aria-label="CYBERWITHDHARM home">
                         <svg class="logo-svg" viewBox="0 0 40 44" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20 2L4 10v12c0 11 16 18 16 18s16-7 16-18V10L20 2z" stroke="url(#logoGradFt)" stroke-width="2" fill="rgba(0,245,212,0.06)"/><path d="M14 22l4 4 8-8" stroke="#00f5d4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="logoGradFt" x1="4" y1="2" x2="36" y2="42"><stop stop-color="#00f5d4"/><stop offset="1" stop-color="#39ff14"/></linearGradient></defs></svg>
                         <img class="logo-watermark-small" src="Images/watermark_logo_82.png" alt="Dharmendra Kumar">
+                        <span class="logo-text">CYBERWITH<span class="logo-dot">DHARM</span></span>
                     </a>
                     <p>Cybersecurity Engineer & Penetration Tester dedicated to building a safer digital world. eJPT v2 Certified | NASA Hall of Fame.</p>
                 </div>

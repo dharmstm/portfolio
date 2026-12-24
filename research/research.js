@@ -36,5 +36,12 @@ document.addEventListener('DOMContentLoaded', () => {
         [search, app, type, severity, sort].forEach(control => { if (control) control.value = ''; });
         applyFilters();
     });
+
+    // Explicit index files also work when the portfolio is opened directly with file://.
+    document.querySelectorAll('a[href$="/"]').forEach(link => {
+        const href = link.getAttribute('href');
+        if (href && !href.startsWith('http')) link.setAttribute('href', `${href}index.html`);
+    });
+
     applyFilters();
 });

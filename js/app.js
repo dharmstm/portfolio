@@ -1,4 +1,24 @@
 document.addEventListener('DOMContentLoaded', () => {
+    // === Theme Toggle ===
+    const themeToggle = document.getElementById('themeToggle');
+    if (themeToggle) {
+        const savedTheme = localStorage.getItem('portfolio-theme');
+        const setTheme = theme => {
+            document.documentElement.dataset.theme = theme;
+            const lightTheme = theme === 'light';
+            themeToggle.setAttribute('aria-pressed', String(lightTheme));
+            themeToggle.setAttribute('aria-label', lightTheme ? 'Switch to dark theme' : 'Switch to light theme');
+            themeToggle.innerHTML = `<i class="fas fa-${lightTheme ? 'sun' : 'moon'}" aria-hidden="true"></i><span class="theme-toggle-label">${lightTheme ? 'Dark' : 'Light'}</span>`;
+        };
+
+        setTheme(savedTheme === 'light' ? 'light' : 'dark');
+        themeToggle.addEventListener('click', () => {
+            const nextTheme = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
+            setTheme(nextTheme);
+            localStorage.setItem('portfolio-theme', nextTheme);
+        });
+    }
+
     // === Preloader ===
     const preloader = document.getElementById('preloader');
     if (preloader) {
